@@ -3,7 +3,7 @@
   <h1>Hi, I'm Obie Munoz 👋</h1>
 
   <p>
-    I'm a <strong>Lead Software Engineer</strong> at <a href="https://www.footlocker.com" rel="noopener" target="_blank"><strong>Foot Locker</strong></a>, specializing in
+    I'm an <strong>Engineering Manager</strong> at <a href="https://www.footlocker.com" rel="noopener" target="_blank"><strong>Foot Locker</strong></a>, specializing in
     <br>
     🚀 <strong>Digital Performance Optimization</strong> & building exceptional <strong>Developer Experiences</strong>.
   </p>
@@ -42,8 +42,6 @@ My key technologies include:
 ## 📊 My GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ObieMunoz&show_icons=true&theme=radical&hide_border=true&count_private=true&rank_icon=github" alt="ObieMunoz's GitHub Stats"/>
-  <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ObieMunoz&theme=radical&hide_border=true" alt="ObieMunoz's GitHub Streak"/>
   <br/>
   </div>
