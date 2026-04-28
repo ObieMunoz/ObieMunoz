@@ -1,5 +1,5 @@
-🛠 Software engineer turned engineering manager
-🔭 I'm currently working on Digital Performance at Foot Locker (Core Web Vitals, Site Speed)
-👯 I'm looking to collaborate on web performance and platform engineering
-💬 Ask me about anything
-📫 Reach me at obiemunozjr@gmail.com
+🛠 Software engineer turned engineering manager<br>
+🔭 I'm currently working on <strong>Digital Performance at Foot Locker</strong> (Core Web Vitals, Site Speed)<br>
+🤝 I'm looking to collaborate on web performance and platform engineering<br>
+💬 Ask me about anything<br>
+📫 Reach me at <a href="mailto:obiemunozjr@gmail.com">obiemunozjr@gmail.com</a>
